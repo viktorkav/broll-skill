@@ -1,5 +1,7 @@
 # broll-skill
 
+> **Arquivado.** A skill `broll` continua na [coleção de skills](https://github.com/viktorkav/skills/tree/main/skills/broll), que faz parte da [base de IA do ViktorKav](https://github.com/viktorkav/ia). Este repositório fica só para consulta.
+
 Skill de [Claude Code](https://claude.com/claude-code) pra buscar e baixar b-roll do YouTube a partir de um roteiro de vídeo.
 
 Dado um roteiro em Markdown, a skill:
